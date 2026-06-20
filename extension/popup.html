@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning Graph</title>
+    <link rel="stylesheet" href="./src/popup.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <form class="search" id="search-form">
+        <label class="search__label" for="concept-search">Concept</label>
+        <div class="search__row">
+          <input
+            id="concept-search"
+            class="search__input"
+            type="search"
+            autocomplete="off"
+            placeholder="Pearson's r, Cohen's d, MLR"
+          >
+          <button class="search__button" type="submit">Search</button>
+        </div>
+      </form>
+
+      <section class="results" id="results" aria-live="polite"></section>
+
+      <section class="graph" aria-live="polite">
+        <nav class="path-trail" aria-label="Concept path">
+          <p class="graph__eyebrow">Path</p>
+          <ol class="path-trail__list" id="path-trail"></ol>
+        </nav>
+
+        <div class="graph__section graph__section--center">
+          <p class="graph__eyebrow">Central concept</p>
+          <article class="node node--center" id="center-node"></article>
+        </div>
+
+        <div class="graph__columns">
+          <section class="graph__section">
+            <p class="graph__eyebrow">Needed to understand this</p>
+            <div class="node-list" id="prerequisite-nodes"></div>
+          </section>
+
+          <section class="graph__section">
+            <p class="graph__eyebrow">Related but not required</p>
+            <div class="node-list" id="related-nodes"></div>
+          </section>
+
+          <section class="graph__section">
+            <p class="graph__eyebrow">Builds on this</p>
+            <div class="node-list" id="dependent-nodes"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/popup.js"></script>
+  </body>
+</html>

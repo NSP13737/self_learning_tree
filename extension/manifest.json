@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Learning Graph MVP",
+  "description": "Search a small concept graph and see prerequisites next to related concepts.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "Learning Graph",
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
